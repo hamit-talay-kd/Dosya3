@@ -1,0 +1,3 @@
+﻿Tag Name,Address,Data Type,Respect Data Type,Client Access,Scan Rate,Scaling,Raw Low,Raw High,Scaled Low,Scaled High,Scaled Data Type,Clamp Low,Clamp High,Eng Units,Description,Negate Value
+"Entegre.ByPass","DB133.DBX2.0",Boolean,1,R/W,500,,,,,,,,,,"",
+"Entegre.Release","DB133.DBX2.1",Boolean,1,R/W,500,,,,,,,,,,"",

@@ -1,0 +1,10 @@
+﻿Tag Name,Address,Data Type,Respect Data Type,Client Access,Scan Rate,Scaling,Raw Low,Raw High,Scaled Low,Scaled High,Scaled Data Type,Clamp Low,Clamp High,Eng Units,Description,Negate Value
+"L256.ByPass","DB10.DBX2.4",Boolean,1,R/W,500,,,,,,,,,,"",
+"L256.CameraProgNo","DB10.DBD8",DWord,1,R/W,500,,,,,,,,,,"",
+"L256.CameraResult","DB10.DBW4",Word,1,R/W,500,,,,,,,,,,"",
+"L256.DummyNo","DB10,STRING16.18",String,1,R/W,500,,,,,,,,,,"",
+"L256.ManOto","DB10.DBX2.2",Boolean,1,R/W,500,,,,,,,,,,"",
+"L256.PaletGeldi","DB10.DBX14.0",Boolean,1,R/W,500,,,,,,,,,,"",
+"L256.ProdListOk","DB10.DBW12",Word,1,R/W,500,,,,,,,,,,"",
+"L256.ProductNo","DB10,STRING36.10",String,1,R/W,500,,,,,,,,,,"",
+"L256.Status","DB10.DBW6",Word,1,R/W,500,,,,,,,,,,"",

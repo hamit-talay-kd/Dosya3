@@ -1,0 +1,5 @@
+﻿Tag Name,Address,Data Type,Respect Data Type,Client Access,Scan Rate,Scaling,Raw Low,Raw High,Scaled Low,Scaled High,Scaled Data Type,Clamp Low,Clamp High,Eng Units,Description,Negate Value
+"Zone_1.L_070.Control.Test_Finish","DB1000.DBX4968.2",Boolean,1,R/W,100,,,,,,,,,,"",
+"Zone_1.L_070.Control.Test_NOK","DB1000.DBX4968.1",Boolean,1,R/W,100,,,,,,,,,,"",
+"Zone_1.L_070.Control.Test_OK","DB1000.DBX4968.0",Boolean,1,R/W,100,,,,,,,,,,"",
+"Zone_1.L_070.Control.Test_Reset","DB1000.DBX4968.3",Boolean,1,R/W,100,,,,,,,,,,"",
